@@ -1,8 +1,8 @@
 {
   "latest_version": "1.0.0",
   "min_version": "1.0.0",
-  "update_message": "نسخه جدید برنامه منتشر شد.",
-  "cafebazaar_url": "",
-  "myket_url": "",
+  "update_message": "نسخه جدید بازی حقیقت یا جرات منتشر شد. برای دریافت امکانات جدید، بازی را به‌روزرسانی کنید",
+  "cafebazaar_url": "https://cafebazaar.ir/app/ir.haghanivision.truthordare",
+  "myket_url": "https://myket.ir/app/ir.haghanivision.truthordare",
   "force_update": false
 }
